@@ -29,3 +29,5 @@ This type will start a fight with a creature of the lvl set.
 	"lvl": "1"
 }
 ````
+```enemy``` will set the creature wich to fight against *(note that the name is case-sensitive)*  
+```lvl```will set the level of that creature *(note that there are no quotes around the number)*  
