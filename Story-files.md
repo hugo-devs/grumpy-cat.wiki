@@ -64,4 +64,4 @@ This will give you more options to control your pop-up.
 	"timer": 2000
 ````
 This will produce a pop-up that will close after 2000ms. Note that ```value``` is replaced by the ```text```-key.
-For all options see <http://tristanedwards.me/sweetalert> (There are a lot).
+For all options see <http://tristanedwards.me/sweetalert> (there are a lot).
