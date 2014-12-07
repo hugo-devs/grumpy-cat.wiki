@@ -53,3 +53,15 @@ the ```value``` key will set the text to display.
 }
 ````
 If a ```title``` key is provided it will be displayed bigger and bold over the ```value```.
+
+
+## advanced_pop
+This will give you more options to control your pop-up.
+````JSON
+	"type": "advanced_pop",
+	"title": "Hello",
+	"text": "from Australia",
+	"timer": 2000
+````
+This will produce a pop-up that will close after 2000ms. Note that ```value``` is replaced by the ```text```-key.
+For all options see <http://tristanedwards.me/sweetalert> (There are a lot).
