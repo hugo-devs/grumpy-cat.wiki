@@ -1,7 +1,7 @@
 The story file is an array of objects. Each object represents one point of the story (story element).
 
 # Element types
-There are 4 types of story elements: ```text```, ```fight```, ```pop``` and ```advanced_pop```  
+There are 4 types of story elements: **```text```**, ```fight```, ```pop``` and ```advanced_pop```  
 Every element has a ```type``` key that tells the game what type that element is.
 ````JSON
 "type": "text"
