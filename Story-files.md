@@ -48,7 +48,7 @@ the ```value``` key will set the text to display.
 ````JSON
 {
 	"type": "pop",
-	"value": "Lorem ipsum dolor sit amit."
+	"value": "Lorem ipsum dolor sit amit.",
 	"title": "I am a header"
 }
 ````
