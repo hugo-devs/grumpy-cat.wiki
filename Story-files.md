@@ -7,6 +7,7 @@ Every element has a ```type``` key that tells the game what type that element is
 "type": "text"
 ````
 
+
 ## text
 This type outputs a message to the timeline on the left of the screen. If playing on a cellphone the timeline will be pulled out.
 
@@ -18,6 +19,7 @@ This type outputs a message to the timeline on the left of the screen. If playin
 ````
 The ```value``` key sets the text to display.  
 The ```type``` key will tell the game that this is a ```text```element
+
 
 ## fight
 This type will start a fight with a creature of the lvl set.
@@ -31,3 +33,23 @@ This type will start a fight with a creature of the lvl set.
 ````
 ```enemy``` will set the creature wich to fight against *(note that the name is case-sensitive)*  
 ```lvl```will set the level of that creature *(note that there are no quotes around the number)*  
+
+## pop
+This will create a pop-up with the text and (optional) title provided.
+
+````JSON
+{
+	"type": "pop",
+	"value": "Hey"
+}
+````
+the ```value``` key will set the text to display.
+
+````JSON
+{
+	"type": "pop",
+	"value": "Lorem ipsum dolor sit amit."
+	"title": "I am a header"
+}
+````
+If a ```title``` key is provided it will be displayed bigger and bold over the ```value```.
