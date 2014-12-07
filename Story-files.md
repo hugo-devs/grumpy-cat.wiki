@@ -13,8 +13,19 @@ This type outputs a message to the timeline on the left of the screen. If playin
 ````JSON
 {
 	"type": "text",
-	"value": "Wow, you beat the Dymynator"
+	"value": "Wow, you beat the Dymynator!"
 }
 ````
 The ```value``` key sets the text to display.  
 The ```type``` key will tell the game that this is a ```text```element
+
+## fight
+This type will start a fight with a creature of the lvl set.
+
+````JSON
+{
+	"type": "fight",
+	"enemy": "Avus-Avis",
+	"lvl": "1"
+}
+````
