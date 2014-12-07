@@ -1,5 +1,13 @@
 The story file is an array of objects. Each object represents one point of the story (story element).
 
+
+# Overview
+- [text](https://github.com/hugo-devs/grumpy-cat/wiki/Story-files#text)
+- [fight](https://github.com/hugo-devs/grumpy-cat/wiki/Story-files#fight)
+- [pop](https://github.com/hugo-devs/grumpy-cat/wiki/Story-files#pop)
+- [advanced_pop](https://github.com/hugo-devs/grumpy-cat/wiki/Story-files#advanced_pop)
+
+
 # Element types
 There are 4 types of story elements: ```text```, ```fight```, ```pop``` and ```advanced_pop```  
 Every element has a ```type``` key that tells the game what type that element is.
