@@ -80,4 +80,7 @@ You can play a sound like so:
 	"type": "sound",
 	"sound_id": "/tracks/293"
 ````
-Note that all sounds must be from [soundcloud](https://soundcloud.com)
+Note that all sounds must be from [soundcloud](https://soundcloud.com).  
+The ```sound_id``` is what comes after ```https://soundcloud.com``` in the URL of a sound.  
+
+So if the URL is ```https://soundcloud.com/name/sound``` the ```sound_id``` would be ```/name/sound```.  
