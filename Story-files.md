@@ -66,10 +66,12 @@ If a ```title``` key is provided it will be displayed bigger and bold over the `
 ## advanced_pop
 This will give you more options to control your pop-up.
 ````JSON
+{
 	"type": "advanced_pop",
 	"title": "Hello",
 	"text": "from Australia",
 	"timer": 2000
+}
 ````
 This will produce a pop-up that will close after 2000ms. Note that ```value``` is replaced by the ```text```-key.
 For all options see <http://tristanedwards.me/sweetalert> (there are a lot).
@@ -77,8 +79,10 @@ For all options see <http://tristanedwards.me/sweetalert> (there are a lot).
 ## sound (WIP)
 You can play a sound like so:
 ````JSON
+{
 	"type": "sound",
 	"sound_id": "/tracks/293"
+}
 ````
 Note that all sounds must be from [soundcloud](https://soundcloud.com).  
 The ```sound_id``` is what comes after ```https://soundcloud.com``` in the URL of a sound.  
