@@ -73,3 +73,11 @@ This will give you more options to control your pop-up.
 ````
 This will produce a pop-up that will close after 2000ms. Note that ```value``` is replaced by the ```text```-key.
 For all options see <http://tristanedwards.me/sweetalert> (there are a lot).
+
+## sound (WIP)
+You can play a sound like so:
+````JSON
+	"type": "sound",
+	"sound_id": "/tracks/293"
+````
+Note that all sounds must be from [soundcloud](https://soundcloud.com)
