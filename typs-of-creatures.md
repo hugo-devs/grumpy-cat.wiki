@@ -1,29 +1,29 @@
-bosses
-lat
--lizzle
--?
--jussi
+## bosses
+### lat
+- lizzle
+- ?
+- jussi
 
-frz
--eirik
--phnax
--hugolo
+### frz
+- eirik
+- phnax
+- hugolo
 
-eng
--laudifant
--ladas
--catoline
-
-
+### eng
+- laudifant
+- ladas
+- catoline
 
 
-starters
-lat
--emmil
+
+
+## starters
+### lat
+- emmil
 -
-frz
--skopper
+### frz
+- skopper
 
-eng
--ferreon
+### eng
+- ferreon
 
