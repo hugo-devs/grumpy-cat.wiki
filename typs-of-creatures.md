@@ -1,29 +1,27 @@
-## bosses
-### lat
-- lizzle
+## Bosses
+### Latin
+- Lizzle
 - ?
-- jussi
+- Jussi
 
-### frz
-- eirik
-- phnax
-- hugolo
+### French
+- Eirik
+- Phnax
+- Hugolo
 
-### eng
-- laudifant
-- ladas
-- catoline
-
-
+### English
+- Laudifant
+- Ladas
+- Catoline
 
 
-## starters
-### lat
-- emmil
+## Starters
+### Latin
+- Emmil
 
-### frz
-- skopper
+### French
+- Skopper
 
-### eng
-- ferreon
+### English
+- Ferreon
 
